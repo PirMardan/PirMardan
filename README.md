@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Pir Mardan 👋
 
-<!--
-**PirMardan/PirMardan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer and SEO specialist.** I build fast websites that rank on Google and bring in real leads.
 
-Here are some ideas to get you started:
+- 🔧 **Stack:** React, Next.js, Node.js, React Native, Flutter, Shopify
+- 📈 **SEO:** technical SEO, local SEO and Google Maps (since 2020), programmatic SEO (pages at scale from data), schema, AI-search optimization
+- 🏢 Founder of [CUBEX Marketing](https://cubexmarketing.com): leads in 90 days, all organic, no ad spend
+- 🩺 Built the 225+ page React site for a Florida medical billing company and run its SEO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I work
+- Clear milestones, short reports, fast replies
+- Clean, documented code in your repo, with no lock-in
+- Honest work: no spam links, no fake reviews
+
+## Contact
+- 🌐 [cubexmarketing.com](https://cubexmarketing.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/pirmardanseo)
+- 📘 [Facebook](https://www.facebook.com/pirmardanseo)
